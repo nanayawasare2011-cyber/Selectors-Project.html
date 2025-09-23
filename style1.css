@@ -1,0 +1,46 @@
+/* Tourist Attractions Section */
+h2 {
+  color: #58A6FF;
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* Box style similar to ul > li bold styling */
+.attraction {
+  background-color: #3462a1;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(75, 73, 151, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect like li:hover */
+.attraction:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px #4F8CC9;
+}
+
+/* Images styled like li::before (but for visuals) */
+.attraction img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  margin: 10px 0;
+  border: 2px solid #21262D;
+}
+
+/* First letter style for attraction description */
+.attraction p::first-letter {
+  font-size: 150%;
+  color: #FF7B72;
+  font-weight: bold;
+}
+
+/* Decorative pseudo-element like li::before */
+.attraction h3::before {
+  content: "🌍 ";
+  color: #FFD700;
+}
